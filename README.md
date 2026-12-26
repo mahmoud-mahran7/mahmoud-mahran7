@@ -165,7 +165,7 @@ I'm interested in Junior Python Backend Developer, Django Backend Developer, and
   <a href="https://www.linkedin.com/in/mahmoud-mahran-97b01b250">
     <img src="https://img.shields.io/badge/LinkedIn-Mahmoud%20Mahran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="mailto:7luffy.zoro7@gmail.com">
+  <a href="mailto:mahmoud77mahran@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
   </a>
   <a href="https://github.com/mahmoud-mahran7">
