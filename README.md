@@ -1,15 +1,15 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0F766E&height=210&section=header&text=Mahmoud%20Ahmed%20Mahran&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Python%20Backend%20Developer%20%7C%20Django%20%7C%20Full-Stack&descAlignY=58&descSize=17"
-    alt="Mahmoud Ahmed Mahran — Python Backend Developer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0F766E&height=210&section=header&text=Mahmoud%20Ahmed%20Mahran&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Software%20Engineer%20%7C%20Python%20%2F%20Django%20%C2%B7%20React&descAlignY=58&descSize=17"
+    alt="Mahmoud Ahmed Mahran — Full-Stack Software Engineer"
     width="100%"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22C6B8&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;Django+%7C+DRF+%7C+PostgreSQL;Building+Secure+and+Scalable+Web+Systems;Full-Stack+Development+with+React"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=22C6B8&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Engineer;Django+%7C+DRF+%7C+PostgreSQL;Building+Secure+and+Scalable+Web+Systems;Full-Stack+Development+with+React"
     alt="Typing introduction"
   />
 </p>
@@ -18,10 +18,10 @@
   <a href="https://github.com/mahmoud-mahran7">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
-  <a href="https://www.linkedin.com/in/mahmoud-mahran-97b01b250">
+  <a href="https://www.linkedin.com/in/mahmoud-mahran7">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:7luffy.zoro7@gmail.com">
+  <a href="mailto:mahmoud77mahran7@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Egypt-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Egypt" />
@@ -34,11 +34,13 @@ Hi! I'm Mahmoud Ahmed Mahran, an Information Technology graduate from the Egypti
 I'm focused on Python Backend Engineering, building web applications and APIs with Django, Django REST Framework, and PostgreSQL. I also work with React to deliver full-stack features and connect front-end applications to backend services.
 
 I'm particularly interested in:
+
 - 🏗️ Designing maintainable backend architectures and RESTful APIs.
 - 🔐 Building secure applications with authentication, authorization, and role-based access control.
 - ⚙️ Developing reliable background jobs and real-time features with Celery, Redis, and Django Channels.
 - 🗄️ Database design, transaction management, and concurrency-safe workflows.
 - 🧪 Writing automated tests and improving application reliability.
+
 My main project is CuraCare, a multi-tenant healthcare SaaS platform that brings together appointment booking, payments, real-time communication, and role-based workflows.
 
 ## 🧰 Technologies & Tools
@@ -52,7 +54,7 @@ My main project is CuraCare, a multi-tenant healthcare SaaS platform that brings
 ### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=django,postgres,redis&perline=6" alt="Django, PostgreSQL and Redis" />
+  <img src="https://skillicons.dev/icons?i=django&perline=6" alt="Django" />
   <img src="https://img.shields.io/badge/Django%20REST%20Framework-API-red?style=flat-square&logo=django&logoColor=white" alt="Django REST Framework" />
   <img src="https://img.shields.io/badge/Django%20Channels-WebSockets-0C4B33?style=flat-square&logo=django&logoColor=white" alt="Django Channels" />
   <img src="https://img.shields.io/badge/Celery-Background%20Tasks-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery" />
@@ -122,7 +124,7 @@ Tech Stack: Python · Django · Django REST Framework · Django Channels · Cele
 
 ### ✨ Key Engineering Highlights
 
-- 🧩 Built a modular Django backend with 25+ apps and 200+ API views for patients, doctors, assistants, hospital administrators, and platform administrators.
+- 🧩 Built a modular Django backend with 29 apps and 200+ API views for patients, doctors, assistants, hospital administrators, and platform administrators.
 - 📅 Developed appointment booking workflows with select_for_update, Redis locks, and database unique constraints to prevent double booking.
 - 💳 Integrated Paymob checkout with HMAC-SHA512 webhook verification, idempotency, payment policies, and double-refund protection.
 - 🔄 Implemented subscription billing workflows with Stripe and Paymob, including monthly/yearly plans, upgrades, downgrades, and invoices.
@@ -130,14 +132,14 @@ Tech Stack: Python · Django · Django REST Framework · Django Channels · Cele
 - 🔐 Implemented RS256 JWT authentication, HttpOnly refresh cookies, Argon2 password hashing, granular RBAC, audit logs, CSP/HSTS, and throttling.
 - 📊 Added analytics dashboards and PDF, Excel, and CSV exports, with CSV-injection sanitization.
 - 🐳 Containerized services using Docker Compose and configured monitoring with Prometheus, Grafana, ELK, and Sentry; deployed on Render.
-- 🧪 Created 1,100+ automated test cases across pytest, Vitest, Playwright, and k6, with an 80% coverage gate.
+- 🧪 Wrote 1,100+ pytest tests behind an 80% coverage gate, plus 800+ Vitest cases and Playwright and k6 suites.
 
 ## 📚 Other Projects
 
 | Project | Description | Technologies |
 |---|---|---|
 | 🌍 Semantic Tourism Information System | Designed an OWL/RDF ontology and implemented semantic search using SPARQL and Apache Jena. | Java, Apache Jena, OWL, RDF, SPARQL |
-| 🧠 Face Recognition with PCA | Built an LFW face-recognition pipeline and compared six machine-learning classifiers using PCA. | Python, scikit-learn, OpenCV, XGBoost |
+| 🧠 Digit Classification with PCA | Built a PCA-based pipeline on the scikit-learn Digits dataset and compared six machine-learning classifiers. | Python, scikit-learn, OpenCV, XGBoost, Pandas |
 | 🤖 Applied AI Labs | Developed an LSTM time-series forecasting model and a sentiment-analysis pipeline. | Python, TensorFlow/Keras, TextBlob |
 | 📚 Library Management System | Developed a desktop MVC application and applied common object-oriented design patterns. | Java, Swing, MVC, Design Patterns |
 | 💧 IoT Water Flow Rate Meter | Built a water-consumption monitoring prototype with sensor-based counting and MQTT telemetry. | ESP32, C++/Arduino, MQTT, OLED |
@@ -161,11 +163,12 @@ Graduation Project: Excellent
 ## 🤝 Let's Connect
 
 I'm interested in Junior Python Backend Developer, Django Backend Developer, and Associate Software Engineer opportunities, as well as meaningful software engineering collaborations.
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/mahmoud-mahran-97b01b250">
+  <a href="https://www.linkedin.com/in/mahmoud-mahran7">
     <img src="https://img.shields.io/badge/LinkedIn-Mahmoud%20Mahran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
-  <a href="mailto:mahmoud77mahran@gmail.com">
+  <a href="mailto:mahmoud77mahran7@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
   </a>
   <a href="https://github.com/mahmoud-mahran7">
